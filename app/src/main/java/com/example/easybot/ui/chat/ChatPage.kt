@@ -43,6 +43,7 @@ import com.example.easybot.R
 import com.example.easybot.domain.model.MessageModel
 import com.example.easybot.ui.theme.ColorModelMessage
 import com.example.easybot.ui.theme.ColorUserMessage
+import com.example.easybot.viewmodel.ChatViewModel
 
 
 @Composable

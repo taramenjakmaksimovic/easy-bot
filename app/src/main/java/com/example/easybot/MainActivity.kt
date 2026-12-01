@@ -11,8 +11,8 @@ import androidx.compose.ui.Modifier
 import androidx.lifecycle.ViewModelProvider
 import com.example.easybot.data.repository.ChatRepositoryImpl
 import com.example.easybot.ui.chat.ChatPage
-import com.example.easybot.ui.chat.ChatViewModel
-import com.example.easybot.ui.chat.ChatViewModelFactory
+import com.example.easybot.viewmodel.ChatViewModel
+import com.example.easybot.viewmodel.ChatViewModelFactory
 import com.example.easybot.ui.theme.EasyBotTheme
 
 class MainActivity : ComponentActivity() {

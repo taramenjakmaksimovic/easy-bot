@@ -1,9 +1,7 @@
 package com.example.easybot.util
 
-import com.example.easybot.BuildConfig
-
 object Constants {
-  val API_KEY = BuildConfig.API_KEY
+  const val API_KEY = "AIzaSyCsTUbFGUy-VxWj1ajsEvltia9PQZDrMDA"
 
 }
 
