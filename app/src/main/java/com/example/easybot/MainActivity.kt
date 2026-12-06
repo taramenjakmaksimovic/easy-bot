@@ -19,7 +19,10 @@ class MainActivity : ComponentActivity() {
         val viewModel = ViewModelProvider(this, factory)[ChatViewModel::class.java]
 
         setContent {
-            ChatPage(viewModel=viewModel)
+            ChatPage(
+                viewModel=viewModel,
+                onExitApp = { finish() }
+            )
         }
     }
 }
