@@ -1,7 +1,7 @@
 package com.example.easybot.util
 
 object Constants {
-  const val API_KEY = "AIzaSyCsTUbFGUy-VxWj1ajsEvltia9PQZDrMDA"
+  const val API_KEY = "YOUR_API_KEY"
 
 }
 
